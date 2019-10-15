@@ -15,15 +15,15 @@
 
 **Engine Options**
 
-`$ENGINE_debug = true;`
+`$ENGINE_debug = true;` Режим отладки. На данный момент просто включает _display_errors_
 
-`$ENGINE_baseurl = "#";`
+`$ENGINE_baseurl = "#";` Основной URL, на который указывает логотип
 
-`$ENGINE_style="default";`
+`$ENGINE_style="default";` Графический шаблон
 
-`$ENGINE_skin="default";`
+`$ENGINE_skin="default";` Вид графического шаблона
 
-`$ENGINE_language="ru_RU";`
+`$ENGINE_language="ru_RU";` Основной язык (сменить нельзя)
 
 **MOTD**
 
